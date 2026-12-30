@@ -1,5 +1,12 @@
 # @tanstack/angular-virtual
 
+## 6.2.6
+
+### Patch Changes
+
+- Updated dependencies [[`d334b25`](https://github.com/TanStack/virtual/commit/d334b2596230ce3660516fed3cd0bd32880fe50b)]:
+  - @tanstack/virtual-core@3.22.4
+
 ## 6.2.5
 
 ### Patch Changes
